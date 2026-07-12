@@ -57,7 +57,7 @@ local Library = {
 
     NotifySide = "Right",
     NotifyIcon = "rbxassetid://78596484157090",
-    NotifyIconSize = UDim2.fromOffset(36, 36),
+    NotifyIconSize = UDim2.fromOffset(50, 50),
     ShowCustomCursor = true,
     ForceCheckbox = false,
     ShowToggleFrameInKeybinds = true,
